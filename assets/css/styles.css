@@ -4,9 +4,11 @@ html {
 body {
   font-size: 15px;
   font-size: 0.9375rem;
-  font-family: "Open sans", Helvetica, Arial, sans-serif;
-  color: #666666;
-  padding: 0;
+  background-color: #E6E6FA; /* lilac background */
+  color: #000000; /* black text */
+  font-family: Arial, sans-serif; /* clean font */
+}
+
 }
 .topspace {
   margin-top: 40px;
@@ -796,3 +798,4 @@ footer.entry-meta .meta-in {
     max-width: 1080px;
   }
 }
+
